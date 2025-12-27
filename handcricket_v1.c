@@ -56,24 +56,20 @@ int main() {
                             break;
                         }
                         pcRuns += pcMove;
-                        if(playerRuns < pcRuns) {
+                        if(playerRuns < pcRuns)
                             break;
-                        }
                     }
                     else {
                         printf("\n\tINVALID BOWL");
                         continue;
                     }
                 }
-                if(playerRuns > pcRuns) {
+                if(playerRuns > pcRuns)
                     printf("\n\t%s WON BY %d RUNS !!!\n\n", playername, playerRuns - pcRuns);
-                }
-                else if(playerRuns < pcRuns) {
+                else if(playerRuns < pcRuns)
                     printf("\n\tPC WINS !!!");
-                }
-                else {
+                else
                     printf("\n\tA DRAW !!!");
-                }
             }
             else if(inningState == 0) {
                 printf("\n\t%s WILL BOWL", playername);
@@ -111,24 +107,20 @@ int main() {
                             break;
                         }
                         playerRuns += playerMove;
-                        if(pcRuns < playerRuns) {
+                        if(pcRuns < playerRuns)
                             break;
-                        }
                     }
                     else {
                         printf("\n\tINVALID BOWL");
                         continue;
                     }
                 }
-                if(pcRuns > playerRuns) {
+                if(pcRuns > playerRuns)
                     printf("\n\tPC WON BY %d RUNS !!!\n\n", pcRuns - playerRuns);
-                }
-                else if(pcRuns < playerRuns) {
+                else if(pcRuns < playerRuns)
                     printf("\n\t%s WINS !!!", playername);
-                }
-                else {
+                else
                     printf("\n\tA DRAW !!!");
-                }
             }
         }
         else {
@@ -170,24 +162,20 @@ int main() {
                             break;
                         }
                         pcRuns += pcMove;
-                        if(playerRuns < pcRuns) {
+                        if(playerRuns < pcRuns)
                             break;
-                        }
                     }
                     else {
                         printf("\n\tINVALID BOWL");
                         continue;
                     }
                 }
-                if(playerRuns > pcRuns) {
+                if(playerRuns > pcRuns)
                     printf("\n\t%s WON BY %d RUNS !!!\n\n", playername, playerRuns - pcRuns);
-                }
-                else if(playerRuns < pcRuns) {
+                else if(playerRuns < pcRuns)
                     printf("\n\tPC WINS !!!");
-                }
-                else {
+                else
                     printf("\n\tA DRAW !!!");
-                }
             }
             else if(inningState == 1) {
                 printf("\n\tPC WON THE TOSS AND CHOSE TO BAT");
@@ -226,23 +214,20 @@ int main() {
                             break;
                         }
                         playerRuns += playerMove;
-                        if(pcRuns < playerRuns) {
+                        if(pcRuns < playerRuns)
                             break;
-                        }
                     }
                     else {
                         printf("\n\tINVALID BOWL");
                         continue;
                     }
                 }
-                if(pcRuns > playerRuns) {
+                if(pcRuns > playerRuns)
                     printf("\n\tPC WON BY %d RUNS !!!\n\n", pcRuns - playerRuns);
-                }
                 else if(playerRuns > pcRuns)
                     printf("\n\t%s WINS !!!", playername);
-                else {
+                else
                     printf("\n\tA DRAW !!!");
-                }
             }
         }
         int playState = -1;
@@ -261,4 +246,5 @@ int main() {
     return 0;
 
 }
+
 
