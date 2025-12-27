@@ -11,7 +11,7 @@ A terminal-based Hand Cricket game written in C.
 - Uses rand() for PC moves
 
 ## Status
-This is **v1** of the project.
+This is **.v1** of the project.
 - Core gameplay is complete
 - Code is currently procedural
 - Refactoring into functions and adding career stats + file I/O planned in future versions
