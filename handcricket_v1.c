@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
-// CAREER RUNS, WIN
+
 int main() {
     srand(time(0));
     char playername[20];
@@ -124,7 +124,7 @@ int main() {
                     }
                 }
                 if(pcRuns > playerRuns) {
-                    printf("\n\tPC WON by %d RUNS !!!\n\n", pcRuns - playerRuns);
+                    printf("\n\tPC WON BY %d RUNS !!!\n\n", pcRuns - playerRuns);
                     break;
                 }
                 else if(pcRuns < playerRuns) {
@@ -185,7 +185,7 @@ int main() {
                     }
                 }
                 if(playerRuns > pcRuns) {
-                    printf("\n\t%s WON by %d RUNS !!!\n\n", playername, playerRuns - pcRuns);
+                    printf("\n\t%s WON BY %d RUNS !!!\n\n", playername, playerRuns - pcRuns);
                     break;
                 }
                 else if(playerRuns < pcRuns) {
@@ -244,7 +244,7 @@ int main() {
                     }
                 }
                 if(pcRuns > playerRuns) {
-                    printf("\n\tPC WON by %d RUNS !!!\n\n", pcRuns - playerRuns);
+                    printf("\n\tPC WON BY %d RUNS !!!\n\n", pcRuns - playerRuns);
                     break;
                 }
                 else if(playerRuns > pcRuns)
@@ -269,4 +269,5 @@ int main() {
             printf("\n\tINVALID CHOICE");
     }
     return 0;
+
 }
