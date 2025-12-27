@@ -67,15 +67,12 @@ int main() {
                 }
                 if(playerRuns > pcRuns) {
                     printf("\n\t%s WON BY %d RUNS !!!\n\n", playername, playerRuns - pcRuns);
-                    break;
                 }
                 else if(playerRuns < pcRuns) {
                     printf("\n\tPC WINS !!!");
-                    break;
                 }
                 else {
                     printf("\n\tA DRAW !!!");
-                    break;
                 }
             }
             else if(inningState == 0) {
@@ -125,14 +122,12 @@ int main() {
                 }
                 if(pcRuns > playerRuns) {
                     printf("\n\tPC WON BY %d RUNS !!!\n\n", pcRuns - playerRuns);
-                    break;
                 }
                 else if(pcRuns < playerRuns) {
                     printf("\n\t%s WINS !!!", playername);
                 }
                 else {
                     printf("\n\tA DRAW !!!");
-                    break;
                 }
             }
         }
@@ -186,15 +181,12 @@ int main() {
                 }
                 if(playerRuns > pcRuns) {
                     printf("\n\t%s WON BY %d RUNS !!!\n\n", playername, playerRuns - pcRuns);
-                    break;
                 }
                 else if(playerRuns < pcRuns) {
                     printf("\n\tPC WINS !!!");
-                    break;
                 }
                 else {
                     printf("\n\tA DRAW !!!");
-                    break;
                 }
             }
             else if(inningState == 1) {
@@ -245,13 +237,11 @@ int main() {
                 }
                 if(pcRuns > playerRuns) {
                     printf("\n\tPC WON BY %d RUNS !!!\n\n", pcRuns - playerRuns);
-                    break;
                 }
                 else if(playerRuns > pcRuns)
                     printf("\n\t%s WINS !!!", playername);
                 else {
                     printf("\n\tA DRAW !!!");
-                    break;
                 }
             }
         }
@@ -271,3 +261,4 @@ int main() {
     return 0;
 
 }
+
